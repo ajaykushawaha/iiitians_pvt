@@ -1,6 +1,7 @@
+// src/components/Navbar.tsx
 import React, { useState } from 'react';
 import { motion, useScroll } from 'motion/react';
-import { Menu, X, Phone, MessageSquare, ArrowRight, ShieldCheck } from 'lucide-react';
+import { Menu, X, MessageSquare, ArrowRight } from 'lucide-react';
 import { Logo } from './Logo';
 
 interface NavbarProps {
@@ -23,7 +24,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenConsultation }) => {
         <div className="flex items-center justify-between h-20">
           
           {/* Brand Logo */}
-          <a href="#" className="flex items-center gap-3">
+          <a href="#home" className="flex items-center gap-3">
             <Logo size="md" />
           </a>
 

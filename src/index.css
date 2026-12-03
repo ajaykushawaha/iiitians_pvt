@@ -1,1 +1,10 @@
 @import "tailwindcss";
+
+/* src/index.css */
+html {
+  scroll-behavior: smooth;
+}
+
+#contact {
+  scroll-margin-top: 5rem; /* Matches h-20 (80px) sticky navbar height */
+}
