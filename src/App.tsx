@@ -53,15 +53,15 @@ export default function App() {
       {/* Floating WhatsApp Quick Action Button */}
       <div className="fixed bottom-6 right-6 z-40">
         <a
-          href="https://wa.me/919044495957?text=Hi%20iitians%20Pvt%20Ltd,%20I%20would%20like%20to%20discuss%20a%20project."
+          href="https://wa.me/918076758024?text=Hi%20iitians%20Pvt%20Ltd,%20I%20would%20like%20to%20discuss%20a%20project."
           target="_blank"
           rel="noopener noreferrer"
           className="w-14 h-14 bg-emerald-600 hover:bg-emerald-500 text-white rounded-2xl shadow-2xl flex items-center justify-center transition-all hover:scale-110 group relative border-2 border-emerald-400"
-          title="Chat with us on WhatsApp 9044495957"
+          title="Chat with us on WhatsApp 8076758024"
         >
           <MessageSquare className="w-7 h-7" />
           <span className="absolute right-full mr-3 bg-slate-900 text-white text-xs font-bold px-3 py-1.5 rounded-xl shadow-lg whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none">
-            Chat: 9044495957
+            Chat: 8076758024
           </span>
         </a>
       </div>

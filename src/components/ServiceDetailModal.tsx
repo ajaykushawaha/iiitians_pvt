@@ -75,7 +75,7 @@ export const ServiceDetailModal: React.FC<ServiceDetailModalProps> = ({ service,
             </button>
 
             <a
-              href="https://wa.me/919044495957"
+              href="https://wa.me/918076758024"
               target="_blank"
               rel="noopener noreferrer"
               className="w-full sm:w-auto bg-slate-100 hover:bg-slate-200 text-slate-800 font-semibold py-3.5 px-6 rounded-xl transition-all flex items-center justify-center gap-2 text-sm"
