@@ -41,13 +41,13 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenConsultation }) => {
           {/* Right Action Buttons */}
           <div className="hidden lg:flex items-center gap-4">
             <a
-              href="https://wa.me/919044495957"
+              href="https://wa.me/918076758024"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-2 text-emerald-400 bg-emerald-950/60 hover:bg-emerald-900/80 border border-emerald-500/30 px-4 py-2 rounded-lg text-sm font-semibold transition-all shadow-sm"
             >
               <MessageSquare className="w-4 h-4 text-emerald-400" />
-              <span>+91 9044495957</span>
+              <span>+91 8076758024</span>
             </a>
 
             <button
@@ -62,7 +62,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenConsultation }) => {
           {/* Mobile Hamburger Toggle */}
           <div className="flex lg:hidden items-center gap-3">
             <a
-              href="https://wa.me/919044495957"
+              href="https://wa.me/918076758024"
               target="_blank"
               rel="noopener noreferrer"
               className="p-2 bg-emerald-600/20 text-emerald-400 rounded-lg border border-emerald-500/30"
