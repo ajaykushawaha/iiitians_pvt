@@ -60,13 +60,13 @@ export const Hero: React.FC<HeroProps> = ({ onOpenConsultation }) => {
               </button>
 
               <a
-                href="https://wa.me/919044495957?text=Hi%20iitians%20Pvt%20Ltd,%20I%20would%20like%20to%20discuss%20a%20project."
+                href="https://wa.me/918076758024?text=Hi%20iitians%20Pvt%20Ltd,%20I%20would%20like%20to%20discuss%20a%20project."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full sm:w-auto bg-slate-800 hover:bg-slate-700 text-white font-semibold px-6 py-4 rounded-xl border border-slate-700 transition-all flex items-center justify-center gap-3 text-base shadow-sm"
               >
                 <MessageSquare className="w-5 h-5 text-emerald-400" />
-                <span>Chat on WhatsApp (+91 9044495957)</span>
+                <span>Chat on WhatsApp (+91 8076758024)</span>
               </a>
             </div>
 

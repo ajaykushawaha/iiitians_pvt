@@ -22,11 +22,11 @@ export const Footer: React.FC<FooterProps> = ({ onOpenConsultation }) => {
 
             <div className="flex items-center gap-3 pt-2">
               <a
-                href="https://wa.me/919044495957"
+                href="https://wa.me/918076758024"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-10 h-10 rounded-xl bg-emerald-600/20 border border-emerald-500/30 flex items-center justify-center text-emerald-400 hover:bg-emerald-600 hover:text-white transition-colors"
-                title="WhatsApp 9044495957"
+                title="WhatsApp 8076758024"
               >
                 <MessageSquare className="w-5 h-5" />
               </a>
@@ -83,8 +83,8 @@ export const Footer: React.FC<FooterProps> = ({ onOpenConsultation }) => {
               </li>
               <li className="flex items-center gap-2.5">
                 <Phone className="w-4 h-4 text-emerald-400 flex-shrink-0" />
-                <a href="https://wa.me/919044495957" target="_blank" rel="noopener noreferrer" className="hover:text-emerald-400 transition-colors font-bold text-emerald-400">
-                  +91 9044495957
+                <a href="https://wa.me/918076758024" target="_blank" rel="noopener noreferrer" className="hover:text-emerald-400 transition-colors font-bold text-emerald-400">
+                  +91 8076758024
                 </a>
               </li>
               <li className="flex items-center gap-2.5">
