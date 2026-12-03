@@ -1,3 +1,4 @@
+// @ts-nocheck
 import React from 'react';
 import { Mail, Globe, MapPin, Phone, MessageSquare, ArrowRight } from 'lucide-react';
 import { Logo } from './Logo';

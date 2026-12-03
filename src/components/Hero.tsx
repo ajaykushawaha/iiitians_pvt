@@ -1,3 +1,4 @@
+/** @jsxRuntime classic */
 import React from 'react';
 import { motion } from 'motion/react';
 import { ArrowRight, CheckCircle2, Shield, Zap, Sparkles, MessageSquare, Code, Cpu, Cloud, Smartphone } from 'lucide-react';

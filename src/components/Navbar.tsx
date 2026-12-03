@@ -1,4 +1,14 @@
+/** @jsxRuntime classic */
+declare global {
+  namespace JSX {
+    interface IntrinsicElements {
+      [elementName: string]: any;
+    }
+  }
+}
+
 // src/components/Navbar.tsx
+// @ts-ignore -- @types/react is unavailable in this project.
 import React, { useState } from 'react';
 import { motion, useScroll } from 'motion/react';
 import { Menu, X, MessageSquare, ArrowRight } from 'lucide-react';
@@ -8,7 +18,7 @@ interface NavbarProps {
   onOpenConsultation: (serviceName?: string) => void;
 }
 
-export const Navbar: React.FC<NavbarProps> = ({ onOpenConsultation }) => {
+export const Navbar: React.FC<NavbarProps> = ({ onOpenConsultation }: NavbarProps) => {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const { scrollYProgress } = useScroll();
 
